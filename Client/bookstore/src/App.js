@@ -6,6 +6,7 @@ import { Toaster, toast } from 'react-hot-toast';
 // Components
 import { BookDetails } from './Components/product/bookDetails';
 import { Loader } from './Components/common/loader';
+import { Snowfall } from './Components/common/Snowfall';
 import { Navbar } from './Components/common/navbar';
 import { Footer } from './Components/common/footer';
 import { Home } from './Pages/home';
@@ -83,6 +84,9 @@ const AppContent = () => {
 
   return (
     <div className="min-h-screen bg-[#faf6ef] text-[#2b1a13] flex flex-col font-sans">
+      {/* Gentle site-wide winter snowfall */}
+      <Snowfall />
+
       {/* Toast Notification Container with warm bookstore theme */}
       <Toaster
         position="top-center"
